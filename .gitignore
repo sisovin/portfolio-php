@@ -1,0 +1,53 @@
+# Composer dependencies
+/vendor/
+
+# Node dependencies
+/node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.sublime-workspace
+*.sublime-project
+*.vscode/
+.idea/
+*.swp
+
+# Environment files
+.env
+.env.*
+
+# Log files
+*.log
+
+# Cache and session
+/storage/
+*.cache
+*.tmp
+*.bak
+*.sess
+
+# PHPStorm
+/.phpstorm.meta.php
+
+# Build output
+/dist/
+build/
+public/build/
+
+# User uploads (if any)
+uploads/
+user_uploads/
+
+# XAMPP/Local config
+xamppfiles/
+*.pid
+
+# Misc
+composer.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json

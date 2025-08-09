@@ -1,0 +1,76 @@
+/* Custom animations */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.animation-spin {
+    animation: spin 4s linear infinite;
+}
+
+/* Glitch effect */
+.glitch-active {
+    animation: glitch 0.5s linear infinite;
+    background: 
+        linear-gradient(90deg, #ff2a6d33 1px, transparent 1px),
+        linear-gradient(0deg, #05d9e833 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.3 !important;
+}
+
+/* Binary animation */
+.binary-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(20px, 1fr));
+    grid-auto-rows: minmax(20px, auto);
+    overflow: hidden;
+}
+
+.binary-digit {
+    transition: all 0.3s ease;
+    font-family: monospace;
+}
+
+/* Project card glow */
+.project-card:hover .project-glow {
+    opacity: 1;
+}
+
+/* Neon text effect */
+.neon-text {
+    text-shadow: 0 0 5px #ff2a6d, 0 0 10px #ff2a6d, 0 0 20px #ff2a6d;
+}
+
+.neon-text-blue {
+    text-shadow: 0 0 5px #05d9e8, 0 0 10px #05d9e8, 0 0 20px #05d9e8;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0d0221;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff2a6d;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #d300c5;
+}
+
+/* Selection styling */
+::selection {
+    background: #05d9e8;
+    color: #0d0221;
+}
